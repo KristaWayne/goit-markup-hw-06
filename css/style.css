@@ -337,6 +337,7 @@ header {
   fill: var(--accent-color);
 }
 .comment {
+  font-family: 'Roboto', sans-serif;
   padding-top: 12px;
   padding-left: 16px;
 }
